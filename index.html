@@ -770,7 +770,7 @@ footer a{color:#fff}
   ];
   var pins=document.querySelectorAll('.pin'),list=document.getElementById('planList'),img=document.getElementById('cpImg');
   spots.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.innerHTML='<b>'+(i+1)+'</b>'+s.t;b.onclick=function(){show(i)};list.appendChild(b);});
-  var big={cozinha:['cozinha-540','cozinha-1080']};
+  var big={cozinha:['cozinha-540','cozinha-1080'],prainha:['prainha-400','prainha-794']};
   function show(i){var s=spots[i];
     var a=big[s.img]||[s.img+'-480',s.img+'-980'];
     img.style.opacity=0;setTimeout(function(){img.src='imagens/'+a[0]+'.webp';img.srcset='imagens/'+a[0]+'.webp 480w, imagens/'+a[1]+'.webp 980w';img.sizes='(max-width:940px) 92vw, 460px';img.alt=s.t+' da Festah';img.onload=function(){img.style.opacity=1};},180);
