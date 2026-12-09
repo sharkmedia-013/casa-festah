@@ -84,7 +84,7 @@ h2{font-size:clamp(40px,6.2vw,78px)}
 .hero .lead{color:rgba(255,255,255,.9);margin-bottom:34px;max-width:52ch}
 .hero .lead strong{color:#fff}
 .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
-.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.78)}
+.hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;font-size:15px;font-weight:500;color:rgba(255,255,255,.85)}
 .hero-meta span{display:flex;align-items:center;gap:8px}
 .hero-meta span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
 .cap{position:absolute;z-index:3;right:max(4vw,20px);top:clamp(110px,18vh,190px);width:clamp(132px,15vw,190px);aspect-ratio:1;filter:drop-shadow(0 14px 24px rgba(0,0,0,.4))}
@@ -122,7 +122,7 @@ h2{font-size:clamp(40px,6.2vw,78px)}
 .tag::before{content:"";position:absolute;top:14px;right:18px;width:16px;height:16px;border-radius:50%;background:var(--sand);box-shadow:inset 0 2px 3px rgba(0,0,0,.25)}
 .tag::after{content:"";position:absolute;top:-34px;right:25px;width:2px;height:52px;background:linear-gradient(var(--cobo),#9a3e1c);border-radius:2px;transform:rotate(12deg);transform-origin:bottom}
 .tag .tno{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;color:var(--cobo);text-transform:uppercase}
-.tag h3{font-size:31px;color:var(--navy);margin:8px 0 16px}
+.tag h3{font-size:31px;color:var(--navy);margin:0 0 16px}
 .tag ul{list-style:none;display:grid;gap:9px;border-top:1.5px dashed rgba(20,38,77,.2);padding-top:16px}
 .tag li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.4}
 .tag li svg{flex:none;width:18px;height:18px;margin-top:1px;color:var(--teal)}
@@ -378,7 +378,6 @@ footer a{color:#fff}
     </svg>
   </div>
   <div class="wrap">
-    <span class="eyebrow">Espaço para festas · São Vicente/SP</span>
     <h1>Sua casa de praia <em>por um dia.</em></h1>
     <p class="lead">Piscina com cascata, prainha, churrasqueira e salão para até 100 pessoas, a 5 minutos da praia. <strong>Você traz a comida e os convidados. O resto já está montado.</strong></p>
     <div class="hero-ctas">
@@ -399,7 +398,6 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="incl-head rv">
       <div>
-        <span class="eyebrow">O que já está te esperando</span>
         <h2>Você traz a comida e os convidados. <span>A casa já vem pronta.</span></h2>
       </div>
       <div>
@@ -410,7 +408,6 @@ footer a{color:#fff}
 
     <div class="tags">
       <article class="tag rv" style="--rot:-1.4deg">
-        <span class="tno">Etiqueta 01 · salão</span>
         <h3>Pra receber</h3>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Salão coberto para <b>até 100 pessoas</b></span></li>
@@ -421,7 +418,6 @@ footer a{color:#fff}
         <span class="stamp">INCLUSO</span>
       </article>
       <article class="tag rv" style="--rot:1.2deg">
-        <span class="tno">Etiqueta 02 · churrasco</span>
         <h3>Pra servir</h3>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Churrasqueira no salão com <b>2 grelhas grandes</b></span></li>
@@ -432,7 +428,6 @@ footer a{color:#fff}
         <span class="stamp">INCLUSO</span>
       </article>
       <article class="tag rv" style="--rot:-.6deg">
-        <span class="tno">Etiqueta 03 · água</span>
         <h3>Pra refrescar</h3>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Piscina com cascata e luz à noite</span></li>
@@ -443,7 +438,6 @@ footer a{color:#fff}
       </article>
       <article class="tag wide rv" style="--rot:.8deg">
         <div class="tagtxt">
-          <span class="tno">Etiqueta 04 · cozinha</span>
           <h3>Pra cozinhar de verdade</h3>
           <ul>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Fogão industrial de <b>5 bocas</b> com coifa</span></li>
@@ -455,7 +449,6 @@ footer a{color:#fff}
         <span class="stamp">INCLUSO</span>
       </article>
       <article class="tag rv" style="--rot:-1deg">
-        <span class="tno">Etiqueta 05 · conforto</span>
         <h3>Pra ninguém fazer fila</h3>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>5 banheiros</b>: 2 femininos e 2 masculinos</span></li>
@@ -476,7 +469,6 @@ footer a{color:#fff}
 <!-- ============ PLANTA ============ -->
 <section class="plan" id="espaco">
   <div class="wrap">
-    <span class="eyebrow">Passeio pelo espaço</span>
     <h2>Conheça a casa antes de visitar.</h2>
     <p class="lead">Toque nos números e veja cada canto com foto real. Da porta da rua até a prainha, tudo fica no mesmo terreno: ninguém sai da festa pra ir a lugar nenhum.</p>
 
@@ -556,7 +548,6 @@ footer a{color:#fff}
   </svg>
   <div class="wrap">
     <div class="rv">
-      <span class="eyebrow">Ritual da casa</span>
       <h2>A piscina é limpa <span>antes de cada festa.</span></h2>
       <p>Quem já alugou espaço com piscina conhece o medo: chegar e encontrar água turva, folha boiando, cheiro forte. Aqui isso não vira surpresa. Antes de cada evento a piscina é limpa, e você recebe a água pronta pra entrar.</p>
       <div class="q"><b>Na prática:</b> as crianças pulam assim que chegam e você não perde a primeira hora da festa resolvendo piscina.</div>
@@ -581,7 +572,6 @@ footer a{color:#fff}
   <div class="wrap">
     <div class="kinds-head rv">
       <div>
-        <span class="eyebrow">Já passou por aqui</span>
         <h2>Uma casa, várias festas.</h2>
       </div>
       <p>A Festah já recebeu casamento, chá de bebê, aniversário e confraternização. Escolha a sua e a gente conversa sobre a data.</p>
@@ -618,7 +608,6 @@ footer a{color:#fff}
 <!-- ============ CASA x FESTAH ============ -->
 <section class="vs grain">
   <div class="wrap">
-    <span class="eyebrow rv">Fazer em casa ou fazer aqui?</span>
     <h2 class="rv">A festa é a mesma. O trabalho, não.</h2>
     <div class="vs-table rv">
       <div class="vs-col home">
@@ -647,7 +636,6 @@ footer a{color:#fff}
 <section class="talk">
   <div class="wrap talk-grid">
     <div class="rv">
-      <span class="eyebrow">Depois da festa</span>
       <h2>O que chega no nosso WhatsApp.</h2>
       <p class="lead">Mensagens que clientes mandaram depois do evento. Sem roteiro, sem edição de texto: do jeito que chegaram.</p>
       <p class="small">Trechos publicados no destaque "Feedback" do Instagram @casa.festah. Nomes omitidos.</p>
@@ -666,7 +654,6 @@ footer a{color:#fff}
 <section class="where" id="onde">
   <div class="wrap where-grid">
     <div class="rv">
-      <span class="eyebrow">Onde fica</span>
       <h2>Fácil de achar. Fácil de explicar pro convidado.</h2>
       <p class="addr"><b>Rua Dona Anita Costa, 477</b>Jardim Independência, São Vicente/SP<br>Ao lado do Carrefour</p>
       <div class="facts">
@@ -688,7 +675,6 @@ footer a{color:#fff}
 <section class="ask" id="consulta">
   <div class="wrap">
     <div class="rv">
-      <span class="eyebrow">Consulta de data</span>
       <h2>Qual é a sua festa?</h2>
       <p>Marque o tipo, a data e quantas pessoas. A mensagem sai pronta no WhatsApp da Festah, já com o valor da diária do dia escolhido.</p>
       <div class="prices">
@@ -731,7 +717,6 @@ footer a{color:#fff}
 <!-- ============ FAQ ============ -->
 <section class="faq grain">
   <div class="wrap">
-    <span class="eyebrow">Antes de perguntar</span>
     <h2>Dúvidas que sempre aparecem</h2>
     <div class="faq-grid">
       <div>
