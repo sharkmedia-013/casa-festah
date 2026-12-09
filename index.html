@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Festah | Casa de praia e eventos em São Vicente: piscina, prainha e salão para 120</title>
-<meta name="description" content="Salão para até 120 pessoas, piscina com cascata, prainha, churrasqueira e cozinha equipada com gás incluso. Jardim Independência, São Vicente, a 5 minutos da praia. Consulte sua data no WhatsApp.">
+<title>Festah | Casa de praia e eventos em São Vicente: piscina, prainha e salão para 100</title>
+<meta name="description" content="Salão para até 100 pessoas, piscina com cascata, prainha, churrasqueira e cozinha equipada com gás incluso. Diárias a partir de R$ 1.000. Jardim Independência, São Vicente, a 5 minutos da praia. Consulte sua data no WhatsApp.">
 <link rel="canonical" href="https://sharkmedia-013.github.io/casa-festah/">
 <meta property="og:title" content="Festah | Sua casa de praia por um dia">
-<meta property="og:description" content="Piscina, prainha, churrasqueira e salão para até 120 pessoas em São Vicente. Você traz a comida e os convidados.">
+<meta property="og:description" content="Piscina, prainha, churrasqueira e salão para até 100 pessoas em São Vicente. Você traz a comida e os convidados.">
 <meta property="og:image" content="https://sharkmedia-013.github.io/casa-festah/imagens/og.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#14264d">
@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Caveat:wght@600&display=swap">
 <link rel="preload" as="image" href="imagens/piscina-salao-1440.webp" imagesrcset="imagens/piscina-salao-720.webp 720w, imagens/piscina-salao-1440.webp 1440w" imagesizes="100vw">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EventVenue","name":"Festah | Casa de praia e eventos","description":"Espaço para festas com piscina, prainha, churrasqueira e salão para até 120 pessoas em São Vicente/SP.","address":{"@type":"PostalAddress","streetAddress":"Rua Dona Anita Costa, 477","addressLocality":"São Vicente","addressRegion":"SP","postalCode":"11380-300","addressCountry":"BR"},"telephone":"+55 13 99173-7696","maximumAttendeeCapacity":120,"image":"https://sharkmedia-013.github.io/casa-festah/imagens/og.jpg","sameAs":["https://www.instagram.com/casa.festah/"]}
+{"@context":"https://schema.org","@type":"EventVenue","name":"Festah | Casa de praia e eventos","description":"Espaço para festas com piscina, prainha, churrasqueira e salão para até 100 pessoas em São Vicente/SP.","address":{"@type":"PostalAddress","streetAddress":"Rua Dona Anita Costa, 477","addressLocality":"São Vicente","addressRegion":"SP","postalCode":"11380-300","addressCountry":"BR"},"telephone":"+55 13 99173-7696","maximumAttendeeCapacity":100,"priceRange":"R$ 1.000 a R$ 1.900 por diária","image":"https://sharkmedia-013.github.io/casa-festah/imagens/og.jpg","sameAs":["https://www.instagram.com/casa.festah/"]}
 </script>
 <style>
 :root{
@@ -298,6 +298,20 @@ h2{font-size:clamp(40px,6.2vw,78px)}
 .ticket .btn{width:100%;justify-content:center;margin-top:6px;background:#25a35a;color:#fff;box-shadow:0 10px 0 -4px #187a40}
 .ticket .alt{display:block;text-align:center;margin-top:16px;font-size:14.5px;color:#5c6170}
 .ticket .alt a{color:var(--navy);font-weight:700}
+.prices{margin-top:30px;background:var(--navy);border-radius:18px;padding:22px 24px 20px;max-width:440px;box-shadow:0 24px 40px -24px rgba(80,25,0,.7);position:relative}
+.prices::after{content:"";position:absolute;left:24px;right:24px;top:-7px;height:14px;background:radial-gradient(circle at 7px 7px,var(--sun) 6px,transparent 6.5px) 0 0/20px 14px repeat-x}
+.pr-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:12px;margin-bottom:6px;border-bottom:1.5px dashed rgba(255,255,255,.22)}
+.pr-h b{font-family:var(--display);font-weight:400;font-size:24px;text-transform:uppercase;letter-spacing:.02em}
+.pr-h span{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.pr{display:flex;align-items:baseline;gap:10px;padding:10px 8px;border-radius:10px;transition:background .25s}
+.pr span{font-size:16px;color:rgba(255,255,255,.88)}
+.pr i{flex:1;border-bottom:2px dotted rgba(255,255,255,.28);transform:translateY(-4px)}
+.pr b{font-family:var(--display);font-weight:400;font-size:28px;color:var(--gold);letter-spacing:.02em}
+.pr.on{background:rgba(242,164,58,.16)}
+.pr.on span{color:#fff;font-weight:700}
+.pr-f{margin-top:10px;font-size:14px!important;color:rgba(255,255,255,.72)!important;line-height:1.5}
+.ask .ticket .pick{max-width:none;color:var(--navy);margin:-4px 0 14px;padding:12px 14px;border-radius:12px;background:#fff4e6;border:1.5px dashed var(--sun);font-size:15px;color:var(--navy)}
+.pick b{color:var(--sun)}
 @media(max-width:920px){.ask .wrap{grid-template-columns:1fr}}
 @media(max-width:480px){.row2{grid-template-columns:1fr}.ticket{padding:28px 22px}}
 
@@ -320,7 +334,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
 footer a{color:#fff}
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;transform:translateY(140%);transition:transform .35s}
 .mbar.show{transform:none}
-.mbar .btn{width:100%;justify-content:center;background:#25a35a;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.mbar .btn{width:100%;justify-content:center;background:#25a35a;color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
 @media(max-width:760px){.mbar{display:block}.top .btn{display:none}}
 
 /* reveal */
@@ -366,12 +380,12 @@ footer a{color:#fff}
   <div class="wrap">
     <span class="eyebrow">Espaço para festas · São Vicente/SP</span>
     <h1>Sua casa de praia <em>por um dia.</em></h1>
-    <p class="lead">Piscina com cascata, prainha, churrasqueira e salão para até 120 pessoas, a 5 minutos da praia. <strong>Você traz a comida e os convidados. O resto já está montado.</strong></p>
+    <p class="lead">Piscina com cascata, prainha, churrasqueira e salão para até 100 pessoas, a 5 minutos da praia. <strong>Você traz a comida e os convidados. O resto já está montado.</strong></p>
     <div class="hero-ctas">
       <a class="btn btn-sun" href="#consulta" data-ev="hero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Consultar minha data</a>
       <a class="btn btn-ghost" href="#espaco">Ver o espaço por dentro</a>
     </div>
-    <div class="hero-meta"><span>Até 120 pessoas</span><span>Gás incluso</span><span>5 banheiros</span></div>
+    <div class="hero-meta"><span>Até 100 pessoas</span><span>Gás incluso</span><span>Diárias a partir de R$ 1.000</span></div>
   </div>
   <div class="waves" aria-hidden="true">
     <svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60c240 40 480-40 720 0s480 40 720 0 480-40 720 0 480 40 720 0v60H0z" fill="#21959a"/></svg>
@@ -399,10 +413,10 @@ footer a{color:#fff}
         <span class="tno">Etiqueta 01 · salão</span>
         <h3>Pra receber</h3>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Salão coberto para <b>até 120 pessoas</b></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Salão coberto para <b>até 100 pessoas</b></span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Mesas e cadeiras para <b>60 pessoas</b> inclusas</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Som ambiente e Wi-Fi liberado</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Varal de luzes no teto inteiro</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Som ambiente com <b>10 caixas JBL</b> e Wi-Fi liberado</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Mais de 500 lâmpadas</b> decorativas e 6 ventiladores</span></li>
         </ul>
         <span class="stamp">INCLUSO</span>
       </article>
@@ -410,9 +424,10 @@ footer a{color:#fff}
         <span class="tno">Etiqueta 02 · churrasco</span>
         <h3>Pra servir</h3>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Churrasqueira dentro do salão</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Cervejeira pra bebida gelada</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Churrasqueira no salão com <b>2 grelhas grandes</b></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Cervejeira de <b>570 litros</b></span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Mesa grande pra montar e servir a comida</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Filtro com água gelada</span></li>
         </ul>
         <span class="stamp">INCLUSO</span>
       </article>
@@ -431,9 +446,9 @@ footer a{color:#fff}
           <span class="tno">Etiqueta 04 · cozinha</span>
           <h3>Pra cozinhar de verdade</h3>
           <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Fogão com coifa industrial</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Fogão industrial de <b>5 bocas</b> com coifa</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span><b>Gás incluso</b>, não precisa levar botijão</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Freezer e micro-ondas</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Freezer vertical 3 em 1 e micro-ondas</span></li>
           </ul>
         </div>
         <figure><img src="imagens/cozinha-540.webp" srcset="imagens/cozinha-540.webp 540w, imagens/cozinha-1080.webp 1080w" sizes="(max-width:640px) 90vw, 400px" alt="Cozinha com bancada de granito, coifa e churrasqueira de tijolinho" loading="lazy"></figure>
@@ -482,7 +497,7 @@ footer a{color:#fff}
           <!-- salão -->
           <rect class="zone" x="40" y="40" width="380" height="300" rx="10"/>
           <rect x="40" y="40" width="380" height="300" rx="10" fill="url(#dots)"/>
-          <text x="58" y="66" class="zone-l">Salão coberto · 120 pessoas</text>
+          <text x="58" y="66" class="zone-l">Salão coberto · 100 pessoas</text>
           <g fill="rgba(255,255,255,.28)">
             <circle cx="110" cy="140" r="14"/><circle cx="180" cy="140" r="14"/><circle cx="250" cy="140" r="14"/><circle cx="320" cy="140" r="14"/>
             <circle cx="110" cy="210" r="14"/><circle cx="180" cy="210" r="14"/><circle cx="250" cy="210" r="14"/><circle cx="320" cy="210" r="14"/>
@@ -618,9 +633,9 @@ footer a{color:#fff}
       <div class="vs-col fh">
         <h3>Na Festah</h3>
         <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Salão coberto pra até 120 pessoas, com mesas e cadeiras pra 60 já no lugar</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Salão coberto pra até 100 pessoas, com mesas e cadeiras pra 60 já no lugar</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>5 banheiros, incluindo um acessível com fraldário</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Cervejeira, freezer, cozinha com coifa e gás incluso</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Cervejeira de 570 litros, freezer, fogão de 5 bocas e gás incluso</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg>Piscina com cascata e prainha, limpas antes de você chegar</li>
         </ul>
       </div>
@@ -656,11 +671,11 @@ footer a{color:#fff}
       <p class="addr"><b>Rua Dona Anita Costa, 477</b>Jardim Independência, São Vicente/SP<br>Ao lado do Carrefour</p>
       <div class="facts">
         <div class="fact"><b>5 min</b><span>da praia</span></div>
-        <div class="fact"><b>120</b><span>pessoas no espaço</span></div>
+        <div class="fact"><b>100</b><span>pessoas no espaço</span></div>
         <div class="fact"><b>60</b><span>lugares sentados inclusos</span></div>
         <div class="fact"><b>5</b><span>banheiros, 1 acessível</span></div>
       </div>
-      <p class="cap-note"><b>Sobre os números:</b> o espaço comporta até 120 convidados. Mesas e cadeiras para 60 já vêm inclusas. Se a sua festa for maior, dá pra complementar. Combine pelo WhatsApp.</p>
+      <p class="cap-note"><b>Sobre os números:</b> o espaço comporta até 100 convidados. Mesas e cadeiras para 60 já vêm inclusas. Se a sua festa for maior, dá pra complementar. Combine pelo WhatsApp.</p>
     </div>
     <div class="mapbox rv">
       <img src="imagens/fachada-1440.webp" srcset="imagens/fachada-720.webp 720w, imagens/fachada-1440.webp 1440w" sizes="(max-width:900px) 92vw, 560px" alt="Fachada da Festah ao entardecer, com letreiro iluminado e jardim de plantas" loading="lazy">
@@ -675,7 +690,14 @@ footer a{color:#fff}
     <div class="rv">
       <span class="eyebrow">Consulta de data</span>
       <h2>Qual é a sua festa?</h2>
-      <p>Marque o tipo, a data e quantas pessoas. A mensagem sai pronta no WhatsApp da Festah e a resposta vem com disponibilidade e valor da sua data.</p>
+      <p>Marque o tipo, a data e quantas pessoas. A mensagem sai pronta no WhatsApp da Festah, já com o valor da diária do dia escolhido.</p>
+      <div class="prices">
+        <div class="pr-h"><b>Diária do espaço</b><span>estrutura completa inclusa</span></div>
+        <div class="pr" data-d="1234"><span>Segunda a quinta</span><i></i><b>R$ 1.000</b></div>
+        <div class="pr" data-d="5"><span>Sexta-feira</span><i></i><b>R$ 1.500</b></div>
+        <div class="pr" data-d="06"><span>Sábado ou domingo</span><i></i><b>R$ 1.900</b></div>
+        <p class="pr-f">Dia de semana sai quase pela metade do fim de semana. Aniversário infantil e confraternização de firma cabem bem em dia de semana.</p>
+      </div>
     </div>
     <form class="ticket rv" id="form" novalidate>
       <div class="th"><b>Festah</b><span>Reserva de data<br>São Vicente · SP</span></div>
@@ -692,13 +714,14 @@ footer a{color:#fff}
         <div class="chips">
           <label><input type="radio" name="conv" value="até 30" ><span>Até 30</span></label>
           <label><input type="radio" name="conv" value="30 a 60" checked><span>30 a 60</span></label>
-          <label><input type="radio" name="conv" value="60 a 120"><span>60 a 120</span></label>
+          <label><input type="radio" name="conv" value="60 a 100"><span>60 a 100</span></label>
         </div>
       </div>
       <div class="row2">
         <div class="fld"><label for="data">Data desejada</label><input class="inp" type="date" id="data"></div>
         <div class="fld"><label for="nome">Seu nome</label><input class="inp" type="text" id="nome" placeholder="Como te chamamos?" autocomplete="given-name"></div>
       </div>
+      <p class="pick" id="pick" hidden></p>
       <button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Consultar minha data no WhatsApp</button>
       <span class="alt">Prefere ver de perto? <a href="#" id="visita">Agendar uma visita ao espaço</a></span>
     </form>
@@ -713,8 +736,8 @@ footer a{color:#fff}
     <div class="faq-grid">
       <div>
         <details><summary>Posso levar minha comida ou contratar meu buffet?</summary><p>A casa foi pensada pra isso: cozinha com fogão industrial, gás incluso, freezer, micro-ondas e mesa grande pra servir. Você traz a comida do seu jeito. Confirme os detalhes na consulta.</p></details>
-        <details><summary>Quanto custa?</summary><p>O valor muda conforme a data e o tipo de festa. Mande a consulta pelo WhatsApp e a resposta já vem com o valor da sua data.</p></details>
-        <details><summary>Cabem 120 pessoas sentadas?</summary><p>O espaço comporta até 120 convidados. As mesas e cadeiras inclusas atendem 60 pessoas. Para mais lugares sentados, combine na consulta.</p></details>
+        <details><summary>Quanto custa?</summary><p>A diária é R$ 1.000 de segunda a quinta, R$ 1.500 na sexta e R$ 1.900 no sábado ou domingo. A estrutura inteira está inclusa nesse valor. Consulte a disponibilidade da sua data pelo WhatsApp.</p></details>
+        <details><summary>Cabem 100 pessoas sentadas?</summary><p>O espaço comporta até 100 convidados. As mesas e cadeiras inclusas atendem 60 pessoas. Para mais lugares sentados, combine na consulta.</p></details>
       </div>
       <div>
         <details><summary>A piscina pode ser usada pelos convidados?</summary><p>Sim. A piscina e a prainha fazem parte do espaço e são limpas antes de cada festa.</p></details>
@@ -754,10 +777,10 @@ footer a{color:#fff}
   // planta
   var spots=[
     {t:'Entrada',img:'entrada',d:'Rampa com corrimão desde a porta. O tapete com o sol da Festah recebe os convidados, e a piscina já aparece logo à frente.'},
-    {t:'Salão coberto',img:'salao',d:'Cobertura em todo o salão, varal de luzes de ponta a ponta e parede texturizada. Cabe até 120 pessoas, com mesas e cadeiras para 60 inclusas.'},
+    {t:'Salão coberto',img:'salao',d:'Cobertura em todo o salão, mais de 500 lâmpadas decorativas, 6 ventiladores e som com 10 caixas JBL. Cabe até 100 pessoas, com mesas e cadeiras para 60 inclusas.'},
     {t:'Piscina com cascata',img:'cascata',d:'Cascata de inox, luz na água à noite e parede de cobogó ao fundo. Limpa antes de cada festa.'},
     {t:'Prainha + ducha',img:'prainha',d:'Área rasa de pedra com ducha ao lado. É onde os pequenos ficam enquanto os adultos aproveitam o salão.'},
-    {t:'Churrasqueira + cozinha',img:'cozinha',d:'Churrasqueira de tijolinho dentro do salão, bancada de granito e fogão com coifa industrial. O gás já está incluso.'},
+    {t:'Churrasqueira + cozinha',img:'cozinha',d:'Churrasqueira de tijolinho com 2 grelhas grandes, bancada de granito e fogão industrial de 5 bocas com coifa. O gás já está incluso, e a cervejeira de 570 litros fica no salão.'},
     {t:'Banheiros',img:'banheiro',d:'Cinco banheiros: dois femininos, dois masculinos e um acessível com fraldário. Papel higiênico e sabão disponíveis.'}
   ];
   var pins=document.querySelectorAll('.pin'),list=document.getElementById('planList'),img=document.getElementById('cpImg');
@@ -776,9 +799,14 @@ footer a{color:#fff}
 
   function src(){var p=new URLSearchParams(location.search);return p.get('utm_source')||'lp';}
   function fmt(v){if(!v)return'';var x=v.split('-');return x[2]+'/'+x[1]+'/'+x[0];}
+  var DN=['domingo','segunda-feira','terça-feira','quarta-feira','quinta-feira','sexta-feira','sábado'];
+  function price(v){if(!v)return null;var p=v.split('-'),w=new Date(+p[0],+p[1]-1,+p[2]).getDay();return {w:w,dia:DN[w],v:(w===0||w===6)?'R$ 1.900':(w===5?'R$ 1.500':'R$ 1.000')};}
+  var pick=document.getElementById('pick');
+  d.addEventListener('change',function(){var pr=price(d.value);document.querySelectorAll('.pr').forEach(function(r){r.classList.toggle('on',!!pr&&r.dataset.d.indexOf(String(pr.w))>-1)});
+    if(pr){pick.hidden=false;pick.innerHTML='Sua data cai '+((pr.w===0||pr.w===6)?'num ':'numa ')+'<b>'+pr.dia+'</b>: diária de <b>'+pr.v+'</b>.';}else pick.hidden=true;});
   document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
     var f=e.target,tipo=f.tipo.value,conv=f.conv.value,nome=document.getElementById('nome').value.trim(),dt=fmt(d.value);
-    var m='Olá, Festah! '+(nome?'Sou '+nome+'. ':'')+'Quero consultar uma data para '+tipo+(dt?' no dia '+dt:'')+', com '+conv+' convidados. Está disponível? Qual o valor?\n[origem: '+src()+']';
+    var m='Olá, Festah! '+(nome?'Sou '+nome+'. ':'')+'Quero consultar uma data para '+tipo+(dt?' no dia '+dt:'')+(price(d.value)?' ('+price(d.value).dia+', diária de '+price(d.value).v+')':'')+', com '+conv+' convidados. Está disponível?\n[origem: '+src()+']';
     window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener');});
   document.getElementById('visita').addEventListener('click',function(e){e.preventDefault();
     var m='Olá, Festah! Gostaria de agendar uma visita para conhecer o espaço. Quais horários vocês têm disponíveis?\n[origem: '+src()+']';
